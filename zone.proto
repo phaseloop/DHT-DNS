@@ -1,0 +1,17 @@
+syntax = "proto3";
+package protobuf;
+option go_package = "github.com/phaseloop/dhtdns";
+
+message Zone {
+  string domain = 1;
+  int64 version = 2;  // Unique ID number for this person.
+  int32 ttl = 3;
+
+  map<string, Entry> entries = 4;
+
+  message Entry {
+    repeated fixed32 AA = 1;
+    repeated bytes AAAA = 2;
+  }
+}
+

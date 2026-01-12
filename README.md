@@ -37,7 +37,7 @@ Zone file format (JSON):
     "entries": {
         "@": {
             "AA": [],
-            "AAA": []
+            "AAAA": []
         }
 
         "ftp": {
